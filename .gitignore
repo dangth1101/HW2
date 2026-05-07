@@ -1,0 +1,40 @@
+# Virtual Environment
+venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Data (too large for GitHub)
+data/
+*.csv
+*.zip
+*.pkl
+*.h5
+
+# Models (too large)
+models/
+*.pt
+*.pth
+*.ckpt
+
+# Results
+results/
+
+# Kaggle credentials (NEVER push this)
+kaggle.json
+.kaggle/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+
+#notebooks
+notebooks/lightning_logs
